@@ -1,5 +1,3 @@
-# Why Xerxes?
-***
 **1. Easier to use:**\
 In comparison to other Stress testing tools on the net Xerxes is a lot easier to use you just have to follow some small steps
 1. download the binary from <a href="https://github.com/sepehrdaddev/Xerxes/releases">Here</a>.
