@@ -26,7 +26,7 @@ You have two ways to do so:
 For building the program you have many ways:
 1. You can use the install script in the source folder:
 all you have to do is to run the following command and it will build and install the program on your system:\
-`cd <path of the source folder> && chmod +x installer.sh && ./installer.sh`
+`cd <path of the source folder> && chmod +x installer.py && ./installer.py`
 
 2. you can manually build it by typing the following commands in the terminal:\
 `cd <path of the source folder> && mkdir build && cd build && cmake ../ && make && rm -rf CMakeCache.txt CMakeFiles cmake_install.cmake Makefile`
