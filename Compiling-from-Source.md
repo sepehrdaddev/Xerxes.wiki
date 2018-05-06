@@ -17,7 +17,8 @@ in the options section you have multiple options:
 for doing so you need to run:
 
 `apt-get update && apt-get -y install build-essential cmake libssl-dev pkgconf # for debian based`
-`yum -y install cmake openssl-devel pkgconf gcc-c++ for redhat based`
+
+`yum -y install cmake openssl-devel pkgconf gcc-c++ # for redhat based`
 
 after installing the dependencies you need to clone the repository and change directory to the repository's folder
 
