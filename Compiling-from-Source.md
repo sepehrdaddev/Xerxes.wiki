@@ -15,4 +15,5 @@ then run:
 
 your Program is compiled and is located in build/bin folder
 
-### For Arch Linux users package build file is available just download PKGBUILD file and run makepkg
+### For Arch Linux users package build file is available just download PKGBUILD file and then run:
+`makepkg -si`
