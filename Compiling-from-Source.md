@@ -14,3 +14,5 @@ then run:
 `mkdir build && cd build && cmake .. && make && cd bin`
 
 your Program is compiled and is located in build/bin folder
+
+### For Arch Linux users package build file is available just download PKGBUILD file and run makepkg
